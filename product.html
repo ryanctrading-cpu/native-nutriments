@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View essential oil details at Native Nutriments.">
+    <title>Product Details - Native Nutriments</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-icon">🌿</span>
+                    <img class="logo-img" src="images/logo.jpg" alt="Native Nutriments">
+                    <span class="logo-text">
+                        <span class="logo-native">Native</span>
+                        <span class="logo-nutriments">Nutriments</span>
+                    </span>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <button class="mobile-menu-btn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="oils.html" class="active">Essential Oils</a></li>
+                    <li><a href="blends.html">Blends</a></li>
+                    <li><a href="products.html">Other Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon">
+                <a href="cart.html" aria-label="View cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="container" style="padding-top: 2rem;">
+        <nav style="font-size: 0.9rem; color: #7A7A7A;">
+            <a href="index.html" style="color: #9BB8A5;">Home</a> /
+            <a href="oils.html" style="color: #9BB8A5;">Essential Oils</a> /
+            <span id="breadcrumb-product">Product</span>
+        </nav>
+    </div>
+
+    <!-- Product Detail -->
+    <section class="product-detail">
+        <div class="container">
+            <div id="product-detail">
+                <!-- Product details will be loaded by JavaScript -->
+                <div class="loading" style="text-align: center; padding: 4rem;">
+                    <p>Loading product details...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="featured-section" style="background-color: #F9F7F4;">
+        <div class="container">
+            <h2>You May Also Like</h2>
+            <div class="divider"></div>
+            <div class="featured-grid" id="related-products">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Native Nutriments</h4>
+                    <p>A ministry dedicated to sharing nature's finest essential oils and wellness products through donations and gifting.</p>
+                    <div class="footer-logo">
+                        <span class="logo-icon">🌿</span>
+                        <img class="logo-img" src="images/logo.jpg" alt="Native Nutriments">
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="oils.html">Essential Oils</a></li>
+                        <li><a href="blends.html">Blends</a></li>
+                        <li><a href="products.html">Other Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="shipping.html">Shipping Info</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <p>Have questions? We'd love to hear from you!</p>
+                    <a href="contact.html" class="btn btn-small">Get In Touch</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Native Nutriments. All rights reserved.</p>
+                <p class="footer-ministry">A Tax-Exempt Ministry</p>
+                <p class="footer-disclaimer">These statements have not been evaluated by the Food and Drug Administration. These products are not intended to diagnose, treat, cure, or prevent any disease.</p>
+                <p class="footer-disclaimer">Native Nutriments is ministry run and does not charge tax, as every item is gifted once a minimum donation is received for a specific item from this website.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/oils-data.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Update breadcrumb and load related products
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const productId = urlParams.get('id');
+
+            if (productId && typeof essentialOils !== 'undefined') {
+                const product = essentialOils.find(o => o.id === productId);
+                if (product) {
+                    // Update breadcrumb
+                    document.getElementById('breadcrumb-product').textContent = product.name;
+                    document.title = product.name + ' - Native Nutriments';
+
+                    // Load 4 random related products
+                    const related = essentialOils
+                        .filter(o => o.id !== productId)
+                        .sort(() => Math.random() - 0.5)
+                        .slice(0, 4);
+
+                    const relatedContainer = document.getElementById('related-products');
+                    related.forEach(oil => {
+                        const card = createProductCard(oil);
+                        relatedContainer.appendChild(card);
+                    });
+                }
+            }
+        });
+    </script>
+</body>
+</html>

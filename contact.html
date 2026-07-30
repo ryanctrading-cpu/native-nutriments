@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Native Nutriments for questions about essential oils and wellness products.">
+    <title>Contact Us - Native Nutriments</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-icon">🌿</span>
+                    <img class="logo-img" src="images/logo.jpg" alt="Native Nutriments">
+                    <span class="logo-text">
+                        <span class="logo-native">Native</span>
+                        <span class="logo-nutriments">Nutriments</span>
+                    </span>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <button class="mobile-menu-btn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="oils.html">Essential Oils</a></li>
+                    <li><a href="blends.html">Blends</a></li>
+                    <li><a href="products.html">Other Products</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon">
+                <a href="cart.html" aria-label="View cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h2 style="color: #9BB8A5; margin-bottom: 1.5rem;">Send Us a Message</h2>
+                    <!-- Sandra did not give us a dedicated contact-form email; defaulting to productiondepartment@pm.me -->
+                    <form id="contact-form" action="mailto:productiondepartment@pm.me" method="POST" enctype="text/plain">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject...</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="order">Order Question</option>
+                                <option value="product">Product Information</option>
+                                <option value="special-oil">Request a Special Oil</option>
+                                <option value="custom-blend">Request a Custom Blend</option>
+                                <option value="wholesale">Wholesale Inquiry</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="How can we help you?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div>
+                    <div style="background: #F9F7F4; padding: 2rem; border-radius: 16px; margin-bottom: 2rem;">
+                        <h3 style="color: #9BB8A5; margin-bottom: 1.5rem;">Get In Touch</h3>
+                        <p style="color: #5A5A5A; margin-bottom: 1.5rem;">Have questions about our essential oils, supplements, or ministry? We're here to help!</p>
+
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="color: #3D3D3D; margin-bottom: 0.5rem; font-size: 1rem;">Website</h4>
+                            <p style="color: #9BB8A5;">www.nativenutriments.com</p>
+                        </div>
+
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="color: #3D3D3D; margin-bottom: 0.5rem; font-size: 1rem;">Response Time</h4>
+                            <p style="color: #5A5A5A;">We typically respond within 24-48 hours</p>
+                        </div>
+
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="color: #3D3D3D; margin-bottom: 0.5rem; font-size: 1rem;">Phone</h4>
+                            <p style="color: #5A5A5A;">479-351-9871</p>
+                        </div>
+
+                        <div>
+                            <h4 style="color: #3D3D3D; margin-bottom: 0.5rem; font-size: 1rem;">Mailing Address</h4>
+                            <p style="color: #5A5A5A;">Native Nutriments, attn: Sandra<br>P O Box 104<br>Kingston, Arkansas 72742</p>
+                        </div>
+                    </div>
+
+                    <div style="background: linear-gradient(135deg, #C5D5CB 0%, #E6E0F0 100%); padding: 2rem; border-radius: 16px;">
+                        <h3 style="color: #3D3D3D; margin-bottom: 1rem;">Looking for a Special Oil?</h3>
+                        <p style="color: #5A5A5A; margin-bottom: 1rem;">If you don't see an essential oil on our site that you're looking for, let us know! We're happy to research and try to source it for you at a reasonable donation.</p>
+                        <p style="color: #5A5A5A; font-size: 0.9rem;">Just select "Request a Special Oil" in the subject dropdown and tell us what you're looking for.</p>
+                    </div>
+
+                    <div style="background: #FDF8F3; padding: 2rem; border-radius: 16px; margin-top: 2rem; border: 1px solid #E6E0F0;">
+                        <h3 style="color: #9BB8A5; margin-bottom: 1rem;">Ministry Information</h3>
+                        <p style="color: #5A5A5A; font-size: 0.95rem;">Native Nutriments is a tax-exempt ministry. We operate through donations and gifting rather than traditional commerce. Your support helps us continue sharing nature's gifts with those seeking natural wellness solutions.</p>
+                    </div>
+
+                    <div style="background: #F9F7F4; padding: 2rem; border-radius: 16px; margin-top: 2rem;">
+                        <h3 style="color: #9BB8A5; margin-bottom: 1rem;">Shipping &amp; Returns</h3>
+                        <p style="color: #5A5A5A; font-size: 0.95rem; margin-bottom: 0.75rem;">We ship anywhere in the United States from Arkansas via USPS (small flat-rate box or Ground Advantage). Free shipping on orders over $100. Up to 6-8 15ml bottles fit in one flat-rate box.</p>
+                        <p style="color: #5A5A5A; font-size: 0.95rem;">Unopened product may be returned. Lost or damaged orders can file a claim with proof of box and product damage.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Native Nutriments</h4>
+                    <p>A ministry dedicated to sharing nature's finest essential oils and wellness products through donations and gifting.</p>
+                    <div class="footer-logo">
+                        <span class="logo-icon">🌿</span>
+                        <img class="logo-img" src="images/logo.jpg" alt="Native Nutriments">
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="oils.html">Essential Oils</a></li>
+                        <li><a href="blends.html">Blends</a></li>
+                        <li><a href="products.html">Other Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="shipping.html">Shipping Info</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <p>Have questions? We'd love to hear from you!</p>
+                    <a href="contact.html" class="btn btn-small">Get In Touch</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Native Nutriments. All rights reserved.</p>
+                <p class="footer-ministry">A Tax-Exempt Ministry</p>
+                <p class="footer-disclaimer">These statements have not been evaluated by the Food and Drug Administration. These products are not intended to diagnose, treat, cure, or prevent any disease.</p>
+                <p class="footer-disclaimer">Native Nutriments is ministry run and does not charge tax, as every item is gifted once a minimum donation is received for a specific item from this website.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/oils-data.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Form submission handler
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Get form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+
+            // In production, this would send to a server
+            // For now, show a success message
+            alert('Thank you for your message! We will get back to you within 24-48 hours.');
+
+            // Reset form
+            this.reset();
+        });
+    </script>
+</body>
+</html>

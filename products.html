@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shop supplements and other wellness products at Native Nutriments.">
+    <title>Other Products - Native Nutriments</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-icon">🌿</span>
+                    <img class="logo-img" src="images/logo.jpg" alt="Native Nutriments">
+                    <span class="logo-text">
+                        <span class="logo-native">Native</span>
+                        <span class="logo-nutriments">Nutriments</span>
+                    </span>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <button class="mobile-menu-btn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="oils.html">Essential Oils</a></li>
+                    <li><a href="blends.html">Blends</a></li>
+                    <li><a href="products.html" class="active">Other Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon">
+                <a href="cart.html" aria-label="View cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Other Products</h1>
+            <p>Nutritional supplements and wellness products to support your health journey</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <h2 style="text-align: center; color: #9BB8A5; margin-bottom: 1rem;">Supplements</h2>
+            <div class="divider" style="margin-bottom: 3rem;"></div>
+
+            <!-- Immune Defense Product -->
+            <div class="product-detail-grid" style="max-width: 900px; margin: 0 auto;">
+                <div class="product-gallery" style="min-height: 300px;">
+                    <div class="product-gallery-placeholder" style="font-size: 6rem;">🛡️</div>
+                </div>
+                <div class="product-details">
+                    <h1>Immune Defense</h1>
+                    <p class="scientific-name" style="color: #7A7A7A;">Nutritional Supplement</p>
+
+                    <div class="product-tabs">
+                        <div class="tab-buttons">
+                            <button class="tab-btn active" data-tab="desc-immune">Description</button>
+                            <button class="tab-btn" data-tab="details-immune">Details</button>
+                        </div>
+
+                        <div class="tab-content active" id="desc-immune">
+                            <p><em>Full description coming soon.</em></p>
+                            <p>A powerful immune support supplement designed to help maintain your body's natural defenses. This premium formula provides comprehensive nutritional support to help you stay healthy and vibrant.</p>
+                        </div>
+
+                        <div class="tab-content" id="details-immune">
+                            <ul class="benefits-list">
+                                <li>180 Capsules per bottle</li>
+                                <li>Premium quality ingredients</li>
+                                <li>Supports natural immune function</li>
+                                <li>Full ingredient list coming soon</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="order-section">
+                        <h3>Order Information</h3>
+                        <div class="size-options">
+                            <div class="size-option selected" data-size="180 capsules" data-product="immune-defense" data-price="92">
+                                <span class="size">180 Capsules</span>
+                                <span class="price">$92.00</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-gold add-to-cart-btn" onclick="addSupplementToCart('immune-defense', 'Immune Defense', '180 capsules', 92)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Supplements -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-top: 3rem;">
+                <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); text-align: center;">
+                    <h4 style="color: #9BB8A5; margin-bottom: 0.5rem;">C60</h4>
+                    <p style="font-size: 0.85rem; color: #7A7A7A;">Suggested donation: coming soon</p>
+                </div>
+                <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); text-align: center;">
+                    <h4 style="color: #9BB8A5; margin-bottom: 0.5rem;">Daily Mushrooms</h4>
+                    <p style="font-size: 0.85rem; color: #7A7A7A;">Suggested donation: coming soon</p>
+                </div>
+                <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); text-align: center;">
+                    <h4 style="color: #9BB8A5; margin-bottom: 0.5rem;">Super Mushrooms</h4>
+                    <p style="font-size: 0.85rem; color: #7A7A7A;">Suggested donation: coming soon</p>
+                </div>
+                <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); text-align: center;">
+                    <h4 style="color: #9BB8A5; margin-bottom: 0.5rem;">Enzymes with Essential Oils</h4>
+                    <p style="font-size: 0.85rem; color: #7A7A7A;">Suggested donation: coming soon</p>
+                </div>
+                <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); text-align: center;">
+                    <h4 style="color: #9BB8A5; margin-bottom: 0.5rem;">Maitake with Essential Oils</h4>
+                    <p style="font-size: 0.85rem; color: #7A7A7A;">Suggested donation: coming soon</p>
+                </div>
+            </div>
+
+            <!-- Tinctures -->
+            <h2 style="text-align: center; color: #9BB8A5; margin: 4rem 0 1rem;">Tinctures</h2>
+            <div class="divider" style="margin-bottom: 3rem;"></div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; max-width: 400px; margin: 0 auto;">
+                <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); text-align: center;">
+                    <h4 style="color: #9BB8A5; margin-bottom: 0.5rem;">Wild Lettuce</h4>
+                    <p style="font-size: 0.85rem; color: #7A7A7A;">Suggested donation: coming soon</p>
+                </div>
+            </div>
+
+            <!-- Coming Soon Section -->
+            <div style="margin-top: 4rem; text-align: center; padding: 3rem; background: #F9F7F4; border-radius: 16px;">
+                <h3 style="color: #9BB8A5; margin-bottom: 1rem;">More Products Coming Soon</h3>
+                <p style="color: #7A7A7A; max-width: 500px; margin: 0 auto;">We are continuously expanding our product offerings. Check back soon for additional nutritional supplements and wellness products.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Native Nutriments</h4>
+                    <p>A ministry dedicated to sharing nature's finest essential oils and wellness products through donations and gifting.</p>
+                    <div class="footer-logo">
+                        <span class="logo-icon">🌿</span>
+                        <img class="logo-img" src="images/logo.jpg" alt="Native Nutriments">
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="oils.html">Essential Oils</a></li>
+                        <li><a href="blends.html">Blends</a></li>
+                        <li><a href="products.html">Other Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="shipping.html">Shipping Info</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <p>Have questions? We'd love to hear from you!</p>
+                    <a href="contact.html" class="btn btn-small">Get In Touch</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Native Nutriments. All rights reserved.</p>
+                <p class="footer-ministry">A Tax-Exempt Ministry</p>
+                <p class="footer-disclaimer">These statements have not been evaluated by the Food and Drug Administration. These products are not intended to diagnose, treat, cure, or prevent any disease.</p>
+                <p class="footer-disclaimer">Native Nutriments is ministry run and does not charge tax, as every item is gifted once a minimum donation is received for a specific item from this website.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/oils-data.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Tab functionality for products page
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const tabId = this.dataset.tab;
+                const parent = this.closest('.product-tabs');
+
+                parent.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                parent.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+
+                this.classList.add('active');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+
+        // Add supplement to cart
+        function addSupplementToCart(id, name, size, price) {
+            let cart = JSON.parse(localStorage.getItem('nativeNutrimentsCart')) || [];
+
+            const existingItem = cart.find(item => item.id === id && item.size === size);
+
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({
+                    id: id,
+                    name: name,
+                    scientificName: 'Supplement',
+                    size: size,
+                    price: price,
+                    quantity: 1
+                });
+            }
+
+            localStorage.setItem('nativeNutrimentsCart', JSON.stringify(cart));
+            updateCartCount();
+            showNotification('Added to cart!');
+        }
+    </script>
+</body>
+</html>

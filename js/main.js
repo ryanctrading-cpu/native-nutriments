@@ -373,6 +373,11 @@ function displayProductDetail(product) {
             this.classList.add('selected');
         });
     });
+    // Default-select the first size so a single "Add to Cart" click always works
+    // (otherwise the first click just fires the "select a size" alert and nothing is added).
+    if (sizeOptions.length > 0) {
+        sizeOptions[0].classList.add('selected');
+    }
 
     // Add to cart
     const addToCartBtn = container.querySelector('#add-to-cart');
@@ -396,11 +401,11 @@ function displayProductDetail(product) {
 let cart = JSON.parse(localStorage.getItem('nativeNutrimentsCart')) || [];
 
 function updateCartCount() {
-    const cartCount = document.querySelector('.cart-count');
-    if (cartCount) {
-        const count = cart.reduce((sum, item) => sum + item.quantity, 0);
-        cartCount.textContent = count;
-    }
+    const count = cart.reduce((sum, item) => sum + item.quantity, 0);
+    // Update every cart badge on the page, not just the first one.
+    document.querySelectorAll('.cart-count').forEach(el => {
+        el.textContent = count;
+    });
 }
 
 function saveCart() {
@@ -522,6 +527,18 @@ function proceedToCheckout() {
 
 // Initialize cart count on page load
 document.addEventListener('DOMContentLoaded', updateCartCount);
+
+// ============================================
+// Dynamic copyright year (keeps the footer current)
+// ============================================
+document.addEventListener('DOMContentLoaded', function() {
+    const year = new Date().getFullYear();
+    document.querySelectorAll('.footer-bottom p').forEach(p => {
+        if (/©|20\d\d/.test(p.textContent) && p.textContent.includes('All rights reserved')) {
+            p.textContent = p.textContent.replace(/20\d\d/, year);
+        }
+    });
+});
 
 // ============================================
 // Cart Page Display

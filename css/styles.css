@@ -883,6 +883,21 @@ ul {
     line-height: 1.5;
 }
 
+.footer-credit {
+    font-size: 0.75rem !important;
+    color: rgba(255,255,255,0.4) !important;
+    margin-top: var(--space-sm);
+}
+
+.footer-credit a {
+    color: var(--gold-light) !important;
+    text-decoration: none;
+}
+
+.footer-credit a:hover {
+    text-decoration: underline;
+}
+
 /* ============================================
    Products Page Styles
    ============================================ */

@@ -450,8 +450,9 @@ ul {
    ============================================ */
 .hero-section {
     position: relative;
-    height: 70vh;
-    min-height: 500px;
+    height: 46vh;
+    min-height: 360px;
+    max-height: 520px;
     overflow: hidden;
 }
 

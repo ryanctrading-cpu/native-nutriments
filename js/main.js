@@ -109,6 +109,39 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 
 // ============================================
+// Featured Promo Carousel (endless scroll)
+// ============================================
+document.addEventListener('DOMContentLoaded', function() {
+    const track = document.getElementById('promo-track');
+    if (!track || typeof essentialOils === 'undefined') return;
+
+    // Top ~24 oils for the marquee. Duplicated once so the -50% CSS loop is seamless.
+    const promoOils = essentialOils.slice(0, 24);
+    const tags = ['Featured', 'Popular', 'Top Rated', 'Fresh Pick'];
+
+    function promoCard(oil, i) {
+        const a = document.createElement('a');
+        a.className = 'promo-card';
+        a.href = `product.html?id=${oil.id}`;
+        a.innerHTML = `
+            <img src="${oil.image}" alt="${oil.name} essential oil" loading="lazy"
+                 onerror="this.onerror=null;this.src='images/logo.jpg'">
+            <div class="promo-name">${oil.name}</div>
+            <span class="promo-tag">${tags[i % tags.length]}</span>
+        `;
+        return a;
+    }
+
+    // Two identical passes -> the CSS keyframe translates by -50% for a gapless loop.
+    for (let pass = 0; pass < 2; pass++) {
+        promoOils.forEach((oil, i) => track.appendChild(promoCard(oil, i)));
+    }
+
+    // Scale the scroll time to the number of cards so speed stays comfortable.
+    track.style.animationDuration = (promoOils.length * 2.6) + 's';
+});
+
+// ============================================
 // Product Card Creation
 // ============================================
 function createProductCard(product) {

@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="css/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garabnd:wght@400;500;600;700&family=Lato:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Header with Logo and Navigation -->
@@ -36,6 +36,7 @@
                     <li><a href="oils.html">Essential Oils</a></li>
                     <li><a href="blends.html">Blends</a></li>
                     <li><a href="products.html">Other Products</a></li>
+                    <li><a href="fertilizer.html">Fertilizer &amp; More</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
@@ -52,58 +53,51 @@
         </div>
     </header>
 
-    <!-- Best Sellers Scrolling Banner -->
-    <div class="bestseller-banner">
-        <div class="banner-track">
-            <div class="banner-item">
-                <span class="banner-star">★</span> Lavender - Best Seller
-            </div>
-            <div class="banner-item">
-                <span class="banner-star">★</span> Sacred Frankincense - Top Rated
-            </div>
-            <div class="banner-item">
-                <span class="banner-star">★</span> Peppermint - Customer Favorite
-            </div>
-            <div class="banner-item">
-                <span class="banner-star">★</span> Tea Tree - Most Popular
-            </div>
-            <div class="banner-item">
-                <span class="banner-star">★</span> Eucalyptus - Highly Recommended
-            </div>
-            <div class="banner-item">
-                <span class="banner-star">★</span> Lemon - Refreshing Choice
-            </div>
-            <div class="banner-item">
-                <span class="banner-star">★</span> Helichrysum - Premium Quality
-            </div>
-            <div class="banner-item">
-                <span class="banner-star">★</span> Roman Chamomile - Soothing Favorite
-            </div>
-            <!-- Duplicate for seamless loop -->
-            <div class="banner-item">
-                <span class="banner-star">★</span> Lavender - Best Seller
-            </div>
-            <div class="banner-item">
-                <span class="banner-star">★</span> Sacred Frankincense - Top Rated
-            </div>
-            <div class="banner-item">
-                <span class="banner-star">★</span> Peppermint - Customer Favorite
-            </div>
-            <div class="banner-item">
-                <span class="banner-star">★</span> Tea Tree - Most Popular
-            </div>
-            <div class="banner-item">
-                <span class="banner-star">★</span> Eucalyptus - Highly Recommended
-            </div>
-            <div class="banner-item">
-                <span class="banner-star">★</span> Lemon - Refreshing Choice
-            </div>
-            <div class="banner-item">
-                <span class="banner-star">★</span> Helichrysum - Premium Quality
-            </div>
-            <div class="banner-item">
-                <span class="banner-star">★</span> Roman Chamomile - Soothing Favorite
-            </div>
+    <!-- Featured / Specials Scrolling Picture Promo -->
+    <div class="promo-carousel">
+        <p class="promo-heading">✨ Featured Oils &amp; Specials</p>
+        <div class="promo-track">
+            <a class="promo-card" href="product.html?id=lavender">
+                <img src="images/oils/lavender.jpg" alt="Lavender essential oil">
+                <div class="promo-name">Lavender</div>
+                <span class="promo-tag">Featured</span>
+            </a>
+            <a class="promo-card" href="product.html?id=sacred-frankincense">
+                <img src="images/oils/frankincense.jpg" alt="Sacred Frankincense essential oil">
+                <div class="promo-name">Sacred Frankincense</div>
+                <span class="promo-tag">Top Rated</span>
+            </a>
+            <a class="promo-card" href="product.html?id=lemon">
+                <img src="images/oils/lemon.jpg" alt="Lemon essential oil">
+                <div class="promo-name">Lemon</div>
+                <span class="promo-tag">Fresh Pick</span>
+            </a>
+            <a class="promo-card" href="product.html?id=lime">
+                <img src="images/oils/lime.jpg" alt="Lime essential oil">
+                <div class="promo-name">Lime</div>
+                <span class="promo-tag">Special</span>
+            </a>
+            <!-- Duplicate set for a seamless loop -->
+            <a class="promo-card" href="product.html?id=lavender">
+                <img src="images/oils/lavender.jpg" alt="Lavender essential oil">
+                <div class="promo-name">Lavender</div>
+                <span class="promo-tag">Featured</span>
+            </a>
+            <a class="promo-card" href="product.html?id=sacred-frankincense">
+                <img src="images/oils/frankincense.jpg" alt="Sacred Frankincense essential oil">
+                <div class="promo-name">Sacred Frankincense</div>
+                <span class="promo-tag">Top Rated</span>
+            </a>
+            <a class="promo-card" href="product.html?id=lemon">
+                <img src="images/oils/lemon.jpg" alt="Lemon essential oil">
+                <div class="promo-name">Lemon</div>
+                <span class="promo-tag">Fresh Pick</span>
+            </a>
+            <a class="promo-card" href="product.html?id=lime">
+                <img src="images/oils/lime.jpg" alt="Lime essential oil">
+                <div class="promo-name">Lime</div>
+                <span class="promo-tag">Special</span>
+            </a>
         </div>
     </div>
 
@@ -144,7 +138,7 @@
     </section>
 
     <!-- Welcome Section -->
-    <section class="welcome-section">
+    <section class="welcome-section intro-highlight">
         <div class="container">
             <div class="welcome-content">
                 <h2>Welcome to Our Ministry</h2>
@@ -182,6 +176,13 @@
                     </div>
                     <h3>Supplements & More</h3>
                     <p>Nutritional supplements and other wellness products</p>
+                </a>
+                <a href="fertilizer.html" class="category-card">
+                    <div class="category-image" style="background: linear-gradient(135deg, var(--sage-green) 0%, var(--gold-light) 100%);">
+                        <div class="category-overlay"></div>
+                    </div>
+                    <h3>Fertilizer & More</h3>
+                    <p>Natural fertilizers and other garden and wellness items</p>
                 </a>
             </div>
         </div>
@@ -244,6 +245,7 @@
                         <li><a href="oils.html">Essential Oils</a></li>
                         <li><a href="blends.html">Blends</a></li>
                         <li><a href="products.html">Other Products</a></li>
+                        <li><a href="fertilizer.html">Fertilizer &amp; More</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">

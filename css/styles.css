@@ -13,6 +13,8 @@
     --soft-cream: #FDF8F3;
     --blush-pink: #F4E4E4;
     --sky-blue: #D4E5ED;
+    --intro-blue: #2E4272;   /* medium-to-deep blue for intro headings/text */
+    --intro-lilac: #EFEAF8;  /* soft lilac / light purple intro background */
 
     /* Accent Colors */
     --gold-accent: #C9A961;
@@ -376,6 +378,74 @@ ul {
 }
 
 /* ============================================
+   Promo Picture Carousel (featured / specials)
+   ============================================ */
+.promo-carousel {
+    background: linear-gradient(90deg, var(--intro-lilac) 0%, var(--sage-green) 50%, var(--intro-lilac) 100%);
+    overflow: hidden;
+    padding: var(--space-sm) 0 var(--space-md);
+}
+
+.promo-heading {
+    text-align: center;
+    font-family: var(--font-heading);
+    color: var(--intro-blue);
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: var(--space-sm);
+}
+
+.promo-track {
+    display: flex;
+    width: max-content;
+    animation: scroll-banner 30s linear infinite;
+}
+
+.promo-track:hover {
+    animation-play-state: paused;
+}
+
+.promo-card {
+    flex-shrink: 0;
+    width: 160px;
+    margin: 0 var(--space-xs);
+    background: var(--bg-white);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+    text-align: center;
+    text-decoration: none;
+    transition: transform var(--transition-fast);
+}
+
+.promo-card:hover {
+    transform: translateY(-4px);
+}
+
+.promo-card img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    display: block;
+}
+
+.promo-card .promo-name {
+    font-family: var(--font-heading);
+    color: var(--text-dark);
+    font-size: 1rem;
+    padding: var(--space-xs) var(--space-xs) 0;
+}
+
+.promo-card .promo-tag {
+    display: inline-block;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--gold-accent);
+    padding: 0.15rem 0.25rem var(--space-xs);
+}
+
+/* ============================================
    Hero Section & Slideshow
    ============================================ */
 .hero-section {
@@ -436,14 +506,14 @@ ul {
 
 .slide-content h1 {
     font-size: 3.5rem;
-    color: var(--text-dark);
+    color: var(--intro-blue);
     margin-bottom: var(--space-md);
-    text-shadow: 0 2px 4px rgba(255,255,255,0.5);
+    text-shadow: 0 2px 4px rgba(255,255,255,0.6);
 }
 
 .slide-content p {
     font-size: 1.5rem;
-    color: var(--text-medium);
+    color: var(--intro-blue);
     font-weight: 300;
 }
 
@@ -477,6 +547,17 @@ ul {
 .welcome-section {
     padding: var(--space-xxl) 0;
     background-color: var(--bg-white);
+}
+
+/* Homepage intro: soft lilac background + deep-blue text (per Sandra's request) */
+.welcome-section.intro-highlight {
+    background-color: var(--intro-lilac);
+}
+
+.welcome-section.intro-highlight .welcome-content h2,
+.welcome-section.intro-highlight .welcome-intro,
+.welcome-section.intro-highlight p {
+    color: var(--intro-blue);
 }
 
 .welcome-content {
@@ -523,7 +604,7 @@ ul {
 
 .categories-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     gap: var(--space-lg);
     margin-top: var(--space-xl);
 }

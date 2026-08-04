@@ -100,7 +100,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         featuredOils.forEach(oilId => {
             const oil = essentialOils.find(o => o.id === oilId);
-            if (oil) {
+            if (oil && nnHasPrice(oil)) {
                 const card = createProductCard(oil);
                 featuredContainer.appendChild(card);
             }
@@ -109,14 +109,28 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 
 // ============================================
+// Visibility filter
+// An oil shows on the site only if it has at least one real price.
+// Matches Sandra's price-form rule: blank/removed oils are left off the site.
+// (Hidden here, not deleted — restoring one is just adding a price.)
+// ============================================
+function nnHasPrice(oil) {
+    const p = oil && oil.prices;
+    return !!p && ((p['5ml'] > 0) || (p['15ml'] > 0) || (p['special'] > 0));
+}
+function nnVisibleOils() {
+    return (typeof essentialOils !== 'undefined') ? essentialOils.filter(nnHasPrice) : [];
+}
+
+// ============================================
 // Featured Promo Carousel (endless scroll)
 // ============================================
 document.addEventListener('DOMContentLoaded', function() {
     const track = document.getElementById('promo-track');
     if (!track || typeof essentialOils === 'undefined') return;
 
-    // Top ~24 oils for the marquee. Duplicated once so the -50% CSS loop is seamless.
-    const promoOils = essentialOils.slice(0, 24);
+    // Top ~24 visible oils for the marquee. Duplicated once so the -50% CSS loop is seamless.
+    const promoOils = nnVisibleOils().slice(0, 24);
     const tags = ['Featured', 'Popular', 'Top Rated', 'Fresh Pick'];
 
     function promoCard(oil, i) {
@@ -228,7 +242,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const productsGrid = document.getElementById('products-grid');
 
     if (productsGrid && typeof essentialOils !== 'undefined') {
-        displayProducts(essentialOils);
+        displayProducts(nnVisibleOils());
     }
 });
 
@@ -253,7 +267,7 @@ document.addEventListener('DOMContentLoaded', function() {
     if (searchInput && typeof essentialOils !== 'undefined') {
         searchInput.addEventListener('input', function() {
             const query = this.value.toLowerCase();
-            const filtered = essentialOils.filter(oil =>
+            const filtered = nnVisibleOils().filter(oil =>
                 oil.name.toLowerCase().includes(query) ||
                 oil.scientificName.toLowerCase().includes(query)
             );
@@ -263,7 +277,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if (searchBtn) {
             searchBtn.addEventListener('click', function() {
                 const query = searchInput.value.toLowerCase();
-                const filtered = essentialOils.filter(oil =>
+                const filtered = nnVisibleOils().filter(oil =>
                     oil.name.toLowerCase().includes(query) ||
                     oil.scientificName.toLowerCase().includes(query)
                 );
@@ -289,9 +303,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
             if (typeof essentialOils !== 'undefined') {
                 if (letter === 'all') {
-                    displayProducts(essentialOils);
+                    displayProducts(nnVisibleOils());
                 } else {
-                    const filtered = essentialOils.filter(oil =>
+                    const filtered = nnVisibleOils().filter(oil =>
                         oil.name.charAt(0).toLowerCase() === letter.toLowerCase()
                     );
                     displayProducts(filtered);

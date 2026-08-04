@@ -10,7 +10,7 @@ const essentialOils = [
         benefits: ["skin conditions", "anti-spasmodic", "anti-inflammatory", "anti-infectious", "acne", "arthritis", "rheumatism", "phlebitis", "insomnia", "tachycardia", "mouth abscess", "nausea", "indigestion", "flatulence", "lowering blood pressure", "fluid retention", "elimination of waste through lymphatic system", "pre-menstrual and menopausal problems", "hair loss", "thrush", "dandruff", "stretch marks", "burns", "minimizing scarring", "herpes", "diaper rash", "cankers", "ulcers", "allergies", "asthma", "athlete’s foot", "boils", "dermatitis", "bruises", "wounds", "earache", "chronic fatigue syndrome", "boost immunity", "May assist with:", "tonsillitis", "cuts", "eczema", "fainting", "headaches", "hysteria", "moodiness", "irritability", "insect bites and stings", "sunburn", "lice", "ringworm", "muscular aches and pains", "dyspepsia", "abdominal cramps", "colic", "flu", "fears", "change", "restlessness", "insecurity", "inner child", "depression", "PMS", "sciatica", "shock", "vertigo", "nerves", "stress"],
         uses: "May increase cell growth (apply to wound or before having an operation to area going to be operated on, may assist the skin to heal and rejuvenate). When in doubt use this oil.<br>also used in aromatherapy (see diffuser)<br>Primary Aromatherapy Methods:<br>Bathing – in a tub of hot water add 1 teaspoon of jojoba oil which will avoid sensitizing your skin with 4 to 6 drops of pure Essential oils/Copals. Soak in the tub as long as you need to.<br>Inhalation – bring water to a steam state and add 2 to 3 drops of pure Essential oils/Copals. Breathe in the steam for a few minutes with a towel draped over the head over the bowl of steaming oils.<br>Massage – a therapeutic way of benefiting and relaxing the body using the Essential oils/Copals which also detoxes the body by draining the lymph system and stimulates the entire circulatory system. Add 15 to 20 drops of oil to your favorite massage oil.<br>Spray – mix 1 teaspoon of Essential oils/Copals to 1 ounce of Vodka (to emulsify the oils) with 7 ounces of distilled water and spray on linens, bedding, towels and use as a room deodorizer to disinfect the air.<br>Vaporization – the best way to add Essential oils/Copals to the air is to use a nebulizing diffuser (see diffuser) which disperses micron-sized particulates for aromatherapy benefits.<br>Aromatic influences: health, love, peace and consciousness. When angry massage the solar plexus with lavender.",
         image: "images/oils/lavender.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 10.5, "15ml": 21, "special": 0 }
     },
     {
         id: "sacred-frankincense",
@@ -20,7 +20,7 @@ const essentialOils = [
         benefits: ["Supports spiritual awareness and meditation", "Promotes feelings of peace and relaxation", "Supports healthy cellular function", "Enhances prayer and contemplation"],
         uses: "Diffuse during meditation or prayer, apply to crown of head, add to skincare routines, or inhale directly from hands.",
         image: "images/oils/frankincense.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 45, "15ml": 92, "special": 0 }
     },
     {
         id: "lemon",
@@ -30,7 +30,7 @@ const essentialOils = [
         benefits: ["Therapeutic Properties: Antibacterial; Anti-anemic; Anti-coagulant; Anti-infectious; Anti-inflammatory; Antimicrobial; Antifungal; Antirheumatic; Antisclerotic; Antispasmodic; Antitoxic; Antiviral; Astringent; Carminative; Depurative; Diaphoretic; Digestive; Diuretic (mild); Febrifuge; Insecticidal; Litholytic; Lymphatic decongestant; Stimulant (pancreas, immune system, white corpuscles); Phlebotonic; Stomachic; Tonic; Vermifuge", "Psychological: Warming, enhancing and invigorating; Antidepressant; Uplifting; Emotionally opens heart chakra; Alleviates fears of loss; Stimulates feelings of trust and security; Lemon oil also has a significant positive effect on concentration. Adding Jasmine and Lavender to the diffuser shows in tests that test scores increase by 50%.", "Dermatological: Alleviates acne; Strengthens nails and hair; Effective against boils, chilblains, corns, herpes, mouth sores and warts; Aids in reduction of varicose veins and cellulite", "Muscles and Joints: Promotes healthy circulation; Reduces blood pressure; Prevents and alleviates toxin buildup; Reduces pain associated with arthritis and rheumatism", "Respiratory System: Promotes opening of airways (combats asthmatic symptoms); Effective in treating bronchitis and throat infections", "Immune System: Effective detoxification of liver, pancreas and lymphatics; Prevents and the body fight colds, flus and infection"],
         uses: "Application and Use: Inhalation — Add a few milliliters of Lemon essential oil to a diffuser to disinfect and aromatically beautify a room. Lemon essential oil has been known to eliminate many types of bacteria and is often used in disinfecting blends with other antibacterial oils such as Pine or Eucalyptus. Lemon essential oil has powerful antiseptic properties and has a lovely aroma and therefore it is a great modifier for medicinal-smelling oils such as Tea Tree and Eucalyptus. Lemon works on a therapeutic, aesthetic and emotional level.<br>Topical: Massage, Compress, Ointment, Bath, Skin Care — Astringent qualities counteract the production of sebum, treating acne. Tones aging skin. Antibacterial properties beneficial to the treatment of boils. Can be added with Lemongrass to shampoo for oily hair.<br>Ingestion: Naturopathic remedies suggest 5-10 drops in a cup of water in the morning to detoxify the body and lift the spirits, \"1 to 3 drops of Lemon oil in a glass of water provides sufficient quantity of essential oil to produce a balanced inhibition and the induction of liver detoxification enzymes.\"<br>Safety: Lemon oil is non-toxic, a non-irritant and non-sensitizing. It may make skin more sensitive to sunlight thus it is advisable to avoid direct sun exposure on areas of skin that have been treated with this oil.",
         image: "images/oils/lemon.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 11, "special": 0 }
     },
     {
         id: "lime",
@@ -40,7 +40,7 @@ const essentialOils = [
         benefits: ["Therapeutic Properties: The therapeutic properties of Lime essential oil are almost identical to those of Lemon, with the addition of these attributes: Antibacterial; Anti-rheumatic; Anti-scorbutic; Antiseptic; Antiviral; Febrifuge; Restorative", "Psychological: Sharpens the mind; clarity of thought; Promotes focused concentration", "Respiratory System: Promotes open breathing passages"],
         uses: "Application and Use: A drop of Lime per two teaspoons of Witch Hazel makes an anti-bacterial astringent. Store in a mixing bottle and apply a small amount twice a day. Lime oil can be sprinkled in the shower, or inhaled from a diffuser to open the respiratory pathways. It blends nicely with all Eucalyptus oils, for a fruity aroma to the herbaceous cineole component of Eucalyptus leaves. As a drink, put 10 drops to a half gallon of purified water. Can also mix 3-5 drops of other oils like Rejuvinate and Slim Me. Makes a tasty drink.<br>Safety: This oil is non-toxic and non-irritating. Cold pressed Lime oil may be photo sensitizing, therefore exposure to sunlight should be limited for 24 hours where it has been applied to the skin. If ingesting for medicinal purposes, consult with a physician if needed.",
         image: "images/oils/lime.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 12, "special": 0 }
     },
     {
         id: "mandarin",
@@ -50,7 +50,7 @@ const essentialOils = [
         benefits: ["Gentle calming properties", "Supports digestive comfort", "Uplifting and cheerful aroma", "Promotes peaceful feelings"],
         uses: "Diffuse for a calming atmosphere, massage diluted onto abdomen, add to lotions, or use in relaxing bath blends.",
         image: "images/oils/mandarin.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 21, "special": 0 }
     },
     {
         id: "orange",
@@ -60,7 +60,7 @@ const essentialOils = [
         benefits: ["Uplifting and mood-enhancing", "Supports healthy immune function", "Natural cleansing properties", "Creates a warm, welcoming atmosphere"],
         uses: "Diffuse for an uplifting environment, add to cleaning products, use in skincare blends, or inhale for a quick mood boost.",
         image: "images/oils/orange.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 12, "special": 0 }
     },
     {
         id: "grapefruit",
@@ -70,7 +70,7 @@ const essentialOils = [
         benefits: ["Energizing and invigorating", "Supports healthy metabolism", "Promotes positive outlook", "Reduces mental fatigue"],
         uses: "Diffuse in the morning for energy, add to body oils for massage, use in skincare for oily skin, or inhale before workouts.",
         image: "images/oils/grapefruit.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 12.5, "special": 0 }
     },
     {
         id: "clary-sage",
@@ -80,7 +80,7 @@ const essentialOils = [
         benefits: ["Promotes emotional balance", "Supports women's wellness", "Calming and relaxing", "Eases monthly discomfort"],
         uses: "Diffuse for relaxation, massage diluted onto abdomen, add to bath water, or apply to pulse points.",
         image: "images/oils/clary-sage.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 27.5, "special": 0 }
     },
     {
         id: "sweet-basil",
@@ -110,7 +110,7 @@ const essentialOils = [
         benefits: ["Grounding and calming", "Supports healthy skin and hair", "Promotes relaxation", "Natural insect repellent"],
         uses: "Diffuse for relaxation, add to hair care products, use in meditation practice, or apply diluted to skin.",
         image: "images/oils/cedarwood.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 11, "special": 0 }
     },
     {
         id: "peppermint",
@@ -120,7 +120,7 @@ const essentialOils = [
         benefits: ["Promotes alertness and energy", "Supports healthy digestion", "Cooling and refreshing sensation", "Supports respiratory health"],
         uses: "Inhale for alertness, massage diluted onto stomach, apply to temples for head tension, or add to foot baths.",
         image: "images/oils/peppermint.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 15, "special": 0 }
     },
     {
         id: "patchouli",
@@ -130,7 +130,7 @@ const essentialOils = [
         benefits: ["Grounding and centering", "Supports healthy skin appearance", "Promotes emotional balance", "Enhances meditation"],
         uses: "Diffuse for grounding, add to skincare products, use in perfume blends, or apply to pulse points.",
         image: "images/oils/patchouli.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 12, "15ml": 24, "special": 0 }
     },
     {
         id: "jasmine",
@@ -140,7 +140,7 @@ const essentialOils = [
         benefits: ["Uplifting and euphoric", "Promotes emotional confidence", "Supports women's wellness", "Enhances romantic atmosphere"],
         uses: "Diffuse for romance, add to perfume blends, use in skincare, or apply to pulse points for confidence.",
         image: "images/oils/jasmine.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 160, "special": 0 }
     },
     {
         id: "geranium",
@@ -150,7 +150,7 @@ const essentialOils = [
         benefits: ["Promotes emotional balance", "Supports healthy, radiant skin", "Balancing for hormones", "Uplifting and calming"],
         uses: "Add to skincare products, diffuse for emotional balance, massage diluted onto skin, or use in floral blends.",
         image: "images/oils/geranium.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 16.5, "special": 0 }
     },
     {
         id: "wintergreen",
@@ -160,7 +160,7 @@ const essentialOils = [
         benefits: ["Supports joint and muscle comfort", "Warming sensation when applied", "Promotes mental alertness", "Refreshing minty aroma"],
         uses: "Massage diluted onto sore muscles, add to sports rubs, diffuse for alertness, or use in pain-relief blends.",
         image: "images/oils/wintergreen.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 15, "special": 0 }
     },
     {
         id: "eucalyptus",
@@ -170,7 +170,7 @@ const essentialOils = [
         benefits: ["Supports clear breathing", "Promotes healthy respiratory function", "Natural cleansing properties", "Invigorating and refreshing"],
         uses: "Add to steam inhalation, diffuse during cold season, use in chest rubs, or add to cleaning products.",
         image: "images/oils/eucalyptus.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 10, "special": 0 }
     },
     {
         id: "fennel-seed",
@@ -180,7 +180,7 @@ const essentialOils = [
         benefits: ["Supports healthy digestion", "Eases occasional bloating", "Supports women's wellness", "Promotes metabolic health"],
         uses: "Massage diluted onto abdomen, diffuse for comfort, add to digestive blends, or use in wellness formulations.",
         image: "images/oils/fennel.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 13.5, "special": 0 }
     },
     {
         id: "carrot-seed",
@@ -190,7 +190,7 @@ const essentialOils = [
         benefits: ["Promotes youthful skin appearance", "Supports cellular regeneration", "Reduces appearance of scars", "Nourishes mature skin"],
         uses: "Add to facial serums, use in anti-aging blends, massage into skin, or add to body oils.",
         image: "images/oils/carrot-seed.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 24.5, "special": 0 }
     },
     {
         id: "galbanum",
@@ -200,7 +200,7 @@ const essentialOils = [
         benefits: ["Grounding and centering", "Supports healthy skin", "Ancient spiritual oil", "Promotes meditation"],
         uses: "Diffuse during meditation, add to skincare blends, use in spiritual practices, or blend with other resins.",
         image: "images/oils/galbanum.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 20, "special": 0 }
     },
     {
         id: "oregano",
@@ -210,7 +210,7 @@ const essentialOils = [
         benefits: ["Powerful immune support", "Strong cleansing properties", "Supports respiratory health", "Promotes digestive wellness"],
         uses: "Take internally in capsules, diffuse for immune support, use in cleaning products, or apply heavily diluted.",
         image: "images/oils/oregano.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 18.5, "special": 0 }
     },
     {
         id: "anise",
@@ -220,7 +220,7 @@ const essentialOils = [
         benefits: ["Supports healthy digestion", "Promotes respiratory health", "Warming and comforting", "Eases occasional discomfort"],
         uses: "Diffuse for comfort, massage onto abdomen, add to respiratory blends, or use in digestive formulations.",
         image: "images/oils/anise.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 16, "special": 0 }
     },
     {
         id: "rosemary",
@@ -230,7 +230,7 @@ const essentialOils = [
         benefits: ["Promotes mental clarity and memory", "Supports healthy hair growth", "Energizing and focusing", "Supports respiratory health"],
         uses: "Diffuse while studying, add to hair care products, massage onto scalp, or inhale for focus.",
         image: "images/oils/rosemary.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 13, "special": 0 }
     },
     {
         id: "birch-bark",
@@ -250,7 +250,7 @@ const essentialOils = [
         benefits: ["Supports healthy digestion", "Eases occasional nausea", "Warming and comforting", "Promotes circulation"],
         uses: "Massage onto stomach, add to warming blends, diffuse for comfort, or use in digestive formulations.",
         image: "images/oils/ginger.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 21, "special": 0 }
     },
     {
         id: "thyme",
@@ -260,7 +260,7 @@ const essentialOils = [
         benefits: ["Powerful immune support", "Supports respiratory health", "Strong cleansing properties", "Promotes overall wellness"],
         uses: "Diffuse during cold season, add to cleaning products, use in immune blends, or apply heavily diluted.",
         image: "images/oils/thyme.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 20, "special": 0 }
     },
     {
         id: "helichrysum",
@@ -270,7 +270,7 @@ const essentialOils = [
         benefits: ["Supports skin healing", "Reduces appearance of scars", "Anti-aging properties", "Promotes healthy skin"],
         uses: "Apply to skin concerns, add to facial serums, use in healing blends, or massage onto affected areas.",
         image: "images/oils/helichrysum.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 70, "15ml": 145, "special": 0 }
     },
     {
         id: "red-myrtle",
@@ -290,7 +290,7 @@ const essentialOils = [
         benefits: ["Promotes healthy circulation", "Warming and comforting", "Supports digestion", "Energizing and stimulating"],
         uses: "Add to massage oils, diffuse for energy, use in warming blends, or add to digestive formulations.",
         image: "images/oils/black-pepper.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 29.5, "special": 0 }
     },
     {
         id: "ylang-ylang",
@@ -300,7 +300,7 @@ const essentialOils = [
         benefits: ["Promotes relaxation", "Romantic and sensual", "Supports healthy skin and hair", "Calms nervous tension"],
         uses: "Diffuse for romance, add to hair care, massage for relaxation, or use in perfume blends.",
         image: "images/oils/ylang-ylang.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 22.5, "special": 0 }
     },
     {
         id: "roman-chamomile",
@@ -310,7 +310,7 @@ const essentialOils = [
         benefits: ["Deeply calming and soothing", "Supports restful sleep", "Gentle for sensitive skin", "Promotes digestive comfort"],
         uses: "Diffuse before bed, add to bath water, apply to skin, or use in calming blends for children.",
         image: "images/oils/chamomile.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 38, "15ml": 75, "special": 0 }
     },
     {
         id: "citronella",
@@ -320,7 +320,7 @@ const essentialOils = [
         benefits: ["Natural insect repellent", "Uplifting and refreshing", "Purifying properties", "Creates fresh environments"],
         uses: "Use in outdoor sprays, diffuse to repel insects, add to candles, or use in cleaning products.",
         image: "images/oils/citronella.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 14, "special": 0 }
     },
     {
         id: "tea-tree",
@@ -330,7 +330,7 @@ const essentialOils = [
         benefits: ["Powerful cleansing properties", "Supports healthy skin", "Natural purifying agent", "Promotes immune health"],
         uses: "Apply to skin blemishes, add to shampoo, use in cleaning products, or diffuse for purification.",
         image: "images/oils/tea-tree.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 9, "15ml": 18, "special": 0 }
     },
     {
         id: "black-cumin",
@@ -340,7 +340,7 @@ const essentialOils = [
         benefits: ["Supports immune function", "Powerful antioxidant", "Promotes respiratory health", "Traditional wellness oil"],
         uses: "Take internally in capsules, add to wellness blends, massage diluted onto skin, or use in immune formulations.",
         image: "images/oils/black-cumin.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 12.5, "special": 0 }
     },
     {
         id: "marjoram",
@@ -350,7 +350,7 @@ const essentialOils = [
         benefits: ["Deeply calming and relaxing", "Supports muscle comfort", "Promotes restful sleep", "Eases tension and stress"],
         uses: "Massage onto tense muscles, diffuse before bed, add to bath water, or use in calming blends.",
         image: "images/oils/marjoram.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 21, "special": 0 }
     },
     {
         id: "cypress",
@@ -360,7 +360,7 @@ const essentialOils = [
         benefits: ["Supports healthy circulation", "Grounding and calming", "Promotes skin appearance", "Supports respiratory health"],
         uses: "Massage onto legs, diffuse for grounding, add to skincare, or use in respiratory blends.",
         image: "images/oils/cypress.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 13, "special": 0 }
     },
     {
         id: "tangerine",
@@ -370,7 +370,7 @@ const essentialOils = [
         benefits: ["Uplifting and calming", "Supports healthy digestion", "Gentle for all ages", "Creates joyful atmosphere"],
         uses: "Diffuse for positivity, add to beverages, massage onto abdomen, or use in children's blends.",
         image: "images/oils/tangerine.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 12, "special": 0 }
     },
     {
         id: "blue-spruce",
@@ -390,7 +390,7 @@ const essentialOils = [
         benefits: ["Spiritual purification", "Supports respiratory health", "Promotes clear thinking", "Emotional release"],
         uses: "Diffuse during meditation, add to prayer practices, use in respiratory blends, or apply for spiritual cleansing.",
         image: "images/oils/hyssop.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 20, "special": 0 }
     },
     {
         id: "sandalwood",
@@ -400,7 +400,7 @@ const essentialOils = [
         benefits: ["Promotes deep meditation", "Nourishes healthy skin", "Deeply grounding", "Supports spiritual practices"],
         uses: "Diffuse during meditation, add to skincare, use in perfume blends, or apply for grounding.",
         image: "images/oils/sandalwood.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 67, "15ml": 133, "special": 0 }
     },
     {
         id: "angelica-root",
@@ -410,7 +410,7 @@ const essentialOils = [
         benefits: ["Grounding and protective", "Promotes courage and strength", "Supports digestion", "Spiritual connection"],
         uses: "Diffuse for grounding, use in meditation, massage for digestive support, or apply for emotional strength.",
         image: "images/oils/angelica.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 28, "15ml": 55, "special": 0 }
     },
     {
         id: "valerian",
@@ -420,7 +420,7 @@ const essentialOils = [
         benefits: ["Promotes restful sleep", "Deeply calming", "Eases nervous tension", "Supports emotional balance"],
         uses: "Diffuse before bed, add to pillow spray, massage diluted onto feet, or use in calming blends.",
         image: "images/oils/valerian.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 45, "15ml": 90, "special": 0 }
     },
     {
         id: "melissa",
@@ -430,7 +430,7 @@ const essentialOils = [
         benefits: ["Calming and uplifting", "Supports emotional balance", "Promotes restful sleep", "Precious and valuable"],
         uses: "Diffuse for calmness, apply to pulse points, add to skincare, or use in emotional support blends.",
         image: "images/oils/melissa.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 93, "15ml": 185, "special": 0 }
     },
     {
         id: "goldenrod",
@@ -450,7 +450,7 @@ const essentialOils = [
         benefits: ["Uplifting and calming", "Promotes positive mood", "Supports healthy skin", "Emotionally balancing"],
         uses: "Diffuse for mood support, add to skincare, use in perfume blends, or apply to pulse points.",
         image: "images/oils/bergamot.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 19, "special": 0 }
     },
     {
         id: "clove-bud",
@@ -520,7 +520,7 @@ const essentialOils = [
         benefits: ["Crisp, grounding forest aroma", "Popular in cleansing and disinfecting blends"],
         uses: "Diffuse for a fresh forest scent, or blend with citrus oils such as Lemon in a room spray.",
         image: "images/oils/pine.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 12, "special": 0 }
     }
 ];
 
@@ -533,7 +533,7 @@ const otherProducts = [
         description: "Description coming soon - A powerful immune support supplement.",
         details: "180 Capsules per bottle",
         image: "images/products/immune-defense.jpg",
-        prices: { "180 capsules": 92 }
+        prices: { "5ml": 0, "15ml": 0, "special": 67 }
     }
 ];
 

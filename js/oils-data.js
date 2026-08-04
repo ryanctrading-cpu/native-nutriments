@@ -84,13 +84,13 @@ const essentialOils = [
     },
     {
         id: "sweet-basil",
-        name: "Sweet Basil",
+        name: "Basil",
         scientificName: "Ocimum basilicum",
         description: "Sweet Basil essential oil is steam distilled from the leaves and flowering tops of the basil plant. This aromatic oil has a fresh, sweet, and slightly spicy herbal scent. Sweet Basil is known for its mentally stimulating properties, promoting clarity, focus, and alertness. It supports healthy respiratory function and digestive comfort. The refreshing aroma helps reduce mental fatigue and promotes a sense of well-being.",
         benefits: ["Promotes mental clarity and focus", "Supports respiratory health", "Aids digestive comfort", "Reduces mental fatigue"],
         uses: "Diffuse while studying or working, massage onto temples, add to steam inhalation, or use in culinary applications.",
         image: "images/oils/basil.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 16.00, "special": 0 }
     },
     {
         id: "turmeric",
@@ -460,17 +460,17 @@ const essentialOils = [
         benefits: ["Supports oral health", "Powerful antioxidant", "Warming and comforting", "Strong immune support"],
         uses: "Use for oral care, add to warming blends, diffuse during cold season, or apply heavily diluted.",
         image: "images/oils/clove.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 12.00, "special": 0 }
     },
     {
         id: "sacred-basil",
-        name: "Sacred Basil",
+        name: "Holy Basil",
         scientificName: "Ocimum sanctum",
         description: "Sacred Basil essential oil, also known as Holy Basil or Tulsi, is steam distilled from the leaves of this revered plant. This sacred oil has a warm, spicy, and slightly sweet aroma with clove-like notes. Sacred Basil is highly valued in Ayurvedic tradition for its adaptogenic properties, helping the body respond to stress. It promotes mental clarity, supports immune function, and is considered deeply purifying for mind, body, and spirit.",
         benefits: ["Adaptogenic stress support", "Promotes mental clarity", "Spiritually purifying", "Supports immune health"],
         uses: "Diffuse for stress relief, use in meditation, add to wellness blends, or apply for emotional support.",
         image: "images/oils/sacred-basil.jpg",
-        prices: { "5ml": 0, "15ml": 0, "special": 0 }
+        prices: { "5ml": 0, "15ml": 17.00, "special": 0 }
     },
     {
         id: "balsam-fir",
